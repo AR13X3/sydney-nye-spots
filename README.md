@@ -2,6 +2,8 @@
 
 An interactive 3D model of Sydney Harbour at night, showing 88 places to watch the New Year's Eve 2026 fireworks. Each spot is a beam of light. For places you can just turn up to, the brighter and taller the beam, the better the score. Ticketed spots are blue, and sold-out, closed or no-view spots are short and grey.
 
+**[Open the map](https://ar13x3.github.io/sydney-nye-spots/)**
+
 ![The night model of Sydney Harbour with ranked spots](docs/overview.jpg)
 
 This is an unofficial project. Ticketing, closures and opening hours were read in December 2026 and can change, so check the official sources before you go.
