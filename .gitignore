@@ -1,0 +1,37 @@
+# local only
+personal/
+scripts/routes.py
+scripts/trips.py
+scripts/station_walks.py
+scripts/rank.py
+scripts/route_check.py
+scripts/walk.py
+
+# one-off exploring scripts and the old look
+backup_flat/
+scripts/aerial*.py
+scripts/audit.py
+scripts/bestcell.py
+scripts/export_scene.py
+scripts/look*.py
+scripts/named.py
+scripts/photo_list.py
+scripts/ridge.py
+scripts/sanity.py
+scripts/show_*.py
+scripts/skyline.py
+
+# map downloads and working files (over 1 GB, made again by the scripts); only the small files the page is built from are kept
+data/*
+!data/scored.json
+!data/photos.json
+!data/photo_picks.json
+!data/places.json
+
+.claude/
+.venv/
+__pycache__/
+.env*
+*.log
+.DS_Store
+Thumbs.db

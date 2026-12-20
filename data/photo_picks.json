@@ -1,0 +1,891 @@
+{
+ "Victoria Rd footpath, White Bay stop": [
+  {
+   "id": "c55776449",
+   "kind": "view",
+   "cap": "Top of the Bridge arch across White Bay, left of the silos, over an old rail line"
+  },
+  {
+   "id": "c55776313",
+   "kind": "spot",
+   "cap": "Victoria Rd traffic with the city skyline to the left; Bridge not in this photo"
+  }
+ ],
+ "Lookes Avenue Reserve": [
+  {
+   "id": "c54385622",
+   "kind": "near",
+   "cap": "Wide panorama with the whole Bridge arch, the harbour and the city, wharf at right"
+  }
+ ],
+ "Barangaroo Reserve": [
+  {
+   "id": "c99697867",
+   "kind": "view",
+   "cap": "Bridge at dusk beyond the lawns, its lower part behind rooftops at right"
+  }
+ ],
+ "Christina St": [
+  {
+   "id": "c112888821",
+   "kind": "near",
+   "cap": "City skyline from a street, with the whole Bridge arch small at the left"
+  }
+ ],
+ "Georges Heights": [
+  {
+   "id": "c56124044",
+   "kind": "near",
+   "cap": "Wide view over bushland to the harbour entrance and ocean; Bridge not in this photo"
+  }
+ ],
+ "Dawes Point Park": [
+  {
+   "id": "o5317615d-f887",
+   "kind": "view",
+   "cap": "Full Bridge arch towering over the waterfront lawn, North Sydney behind"
+  },
+  {
+   "id": "od386ecab-6027",
+   "kind": "spot",
+   "cap": "Old cannons on the upper lawn looking down to the water; Bridge not in this photo"
+  }
+ ],
+ "Lavender Bay Parklands": [
+  {
+   "id": "c142707364",
+   "kind": "view",
+   "cap": "Full Bridge arch and city over the boats from the waterfront lawn"
+  },
+  {
+   "id": "c126416392",
+   "kind": "near",
+   "cap": "Bridge arch and skyline over palms and a rooftop, from higher up the slope"
+  },
+  {
+   "id": "c182731824",
+   "kind": "near",
+   "cap": "Bridge, jetty, kayaks and picnic lawn at the head of the bay"
+  }
+ ],
+ "Goat Island": [
+  {
+   "id": "c48703281",
+   "kind": "spot",
+   "cap": "Sandstone building and lawn on the island, a bit of the Bridge arch behind the palm"
+  },
+  {
+   "id": "c48703154",
+   "kind": "spot",
+   "cap": "Old red-roofed house above a wide lawn; Bridge not in this photo"
+  }
+ ],
+ "Victoria St, north end": [
+  {
+   "id": "c56346898",
+   "kind": "near",
+   "cap": "Bridge and Opera House over Woolloomooloo wharf, from well above street level"
+  }
+ ],
+ "St Leonards Park": [
+  {
+   "id": "c112862009",
+   "kind": "near",
+   "cap": "Opera House at left; upper Bridge arch right of the white tower, which hides its left end"
+  }
+ ],
+ "Thornton Park": [
+  {
+   "id": "c54385622",
+   "kind": "view",
+   "cap": "Whole Bridge across the water, with the city and the ferry wharf at right"
+  },
+  {
+   "id": "c85105771",
+   "kind": "near",
+   "cap": "Barangaroo towers across the water; the Bridge is out of frame"
+  },
+  {
+   "id": "c150155667",
+   "kind": "spot",
+   "cap": "Old sandstone building with a grassy slope and cafe umbrellas beside it"
+  }
+ ],
+ "Pirrama Park": [
+  {
+   "id": "c75965352",
+   "kind": "view",
+   "cap": "Bridge arch beyond the timber boardwalk at the water's edge, on a dark cloudy day"
+  },
+  {
+   "id": "c147037064",
+   "kind": "near",
+   "cap": "From above the park: boardwalk below, Bridge arch over the wharf roof at right"
+  },
+  {
+   "id": "c49897222",
+   "kind": "spot",
+   "cap": "The wide timber boardwalk, looking away from the Bridge towards the Anzac Bridge"
+  }
+ ],
+ "Glebe foreshore (Bicentennial Park)": [
+  {
+   "id": "c15264402",
+   "kind": "near",
+   "cap": "Anzac Bridge across the bay, with the Harbour Bridge arch small beneath its deck"
+  },
+  {
+   "id": "c160969314",
+   "kind": "spot",
+   "cap": "Large fig tree by the water with lawn behind"
+  }
+ ],
+ "Cockatoo Island": [
+  {
+   "id": "c115431022",
+   "kind": "spot",
+   "cap": "Waterside lawn with an old crane, city towers far off at left; Bridge not in this photo"
+  }
+ ],
+ "Bennelong Lawn": [
+  {
+   "id": "c157070885",
+   "kind": "view",
+   "cap": "Opera House steps from above, with most of the arch to the left"
+  },
+  {
+   "id": "c36783520",
+   "kind": "near",
+   "cap": "Fireworks at the Bridge at night, with trees hiding the right end (not New Year's Eve)"
+  }
+ ],
+ "Birchgrove Park": [
+  {
+   "id": "c48970368",
+   "kind": "view",
+   "cap": "Bridge arch across Snails Bay, over the lawn and picket fence; zoomed in"
+  },
+  {
+   "id": "c40349002",
+   "kind": "spot",
+   "cap": "The oval with its picket fence and shady edge; Bridge not in this photo"
+  }
+ ],
+ "Tarpeian Lawn": [
+  {
+   "id": "c36783520",
+   "kind": "view",
+   "cap": "Fireworks beside the lit Bridge above dark palms (2013 Fleet Review, not New Year's Eve)"
+  },
+  {
+   "id": "c76708023",
+   "kind": "near",
+   "cap": "Whole Bridge, pylon to pylon, over the walkway by the water"
+  },
+  {
+   "id": "c60721178",
+   "kind": "spot",
+   "cap": "Opera House forecourt, Bridge at left, rock wall with trees on top at right"
+  }
+ ],
+ "Waterdale Park": [
+  {
+   "id": "c145154029",
+   "kind": "near",
+   "cap": "Cruise terminal gate; only the top of the Bridge shows beside a docked ship"
+  }
+ ],
+ "Balls Head / Coal Loader": [
+  {
+   "id": "c122986203",
+   "kind": "near",
+   "cap": "Bridge with an apartment tower in front of the arch, and the city skyline at right"
+  }
+ ],
+ "Dumaresq Reserve": [
+  {
+   "id": "c12784783",
+   "kind": "view",
+   "cap": "Whole Bridge across the water, with a few city towers at left; zoomed in"
+  },
+  {
+   "id": "c12784798",
+   "kind": "near",
+   "cap": "Wide view from the water's edge: the Bridge is small at left across the bay"
+  },
+  {
+   "id": "c12784838",
+   "kind": "spot",
+   "cap": "Rocks, a sea wall and a strip of beach along the bay; Bridge not in this photo"
+  }
+ ],
+ "Giba Park": [
+  {
+   "id": "c68569375",
+   "kind": "view",
+   "cap": "Top of the arch above a long wharf building, with city towers to the right"
+  },
+  {
+   "id": "c147037064",
+   "kind": "view",
+   "cap": "Wide water view with the Bridge arch at right behind the wharf"
+  },
+  {
+   "id": "c57809223",
+   "kind": "spot",
+   "cap": "Park walkway and stone terraces above the water; the Bridge is small at right"
+  }
+ ],
+ "Berry Island Reserve": [
+  {
+   "id": "c52960073",
+   "kind": "spot",
+   "cap": "Small sandy shore with rocks and bush; wooded headland opposite; Bridge not in this photo"
+  }
+ ],
+ "St Peters Park": [
+  {
+   "id": "c127873965",
+   "kind": "near",
+   "cap": "Part of the arch behind a church spire, with the city skyline at sunset"
+  },
+  {
+   "id": "c53107948",
+   "kind": "near",
+   "cap": "Fireworks behind the Bridge at night, with light trails from boats on the bay"
+  }
+ ],
+ "Taronga Zoo": [
+  {
+   "id": "c60554370",
+   "kind": "view",
+   "cap": "Bridge arch framed by trees at the end of a zoo path"
+  },
+  {
+   "id": "c24940006",
+   "kind": "near",
+   "cap": "City skyline and the Bridge at far right, seen from the zoo cable car"
+  },
+  {
+   "id": "c58558963",
+   "kind": "spot",
+   "cap": "White zoo entrance building with a dome and arched doorway"
+  }
+ ],
+ "Lower Bradfield Park": [
+  {
+   "id": "c73936456",
+   "kind": "view",
+   "cap": "Bridge arch rising overhead on the right, Opera House and city across the water"
+  },
+  {
+   "id": "c71316660",
+   "kind": "view",
+   "cap": "Night view from a stone shelter: Opera House on the left, part of the lit Bridge on the right"
+  },
+  {
+   "id": "c56123806",
+   "kind": "spot",
+   "cap": "Park lawn below the Bridge's stone pylon, with the deck curving away"
+  }
+ ],
+ "Campbells Cove": [
+  {
+   "id": "c149612126",
+   "kind": "view",
+   "cap": "Bridge arch and pylons above the Park Hyatt hotel, seen across the cove"
+  },
+  {
+   "id": "c72212037",
+   "kind": "view",
+   "cap": "Bridge lit red at night above the Park Hyatt hotel"
+  },
+  {
+   "id": "c127024153",
+   "kind": "spot",
+   "cap": "Night panorama of the promenade and old storehouses, Bridge at the right"
+  }
+ ],
+ "Dudley Page Reserve": [
+  {
+   "id": "c76707982",
+   "kind": "view",
+   "cap": "Across the reserve lawn: city skyline and the whole Bridge, small in the distance"
+  },
+  {
+   "id": "c68848239",
+   "kind": "view",
+   "cap": "Whole Bridge arch, small and hazy, over the edge of the lawn"
+  },
+  {
+   "id": "c61797698",
+   "kind": "view",
+   "cap": "City lights after sunset; the Bridge is only a faint dark outline right of the towers"
+  }
+ ],
+ "Curraghbeena Park": [
+  {
+   "id": "c61686401",
+   "kind": "spot",
+   "cap": "Curraghbeena Point and its apartment blocks seen from a ferry; Bridge not in this photo"
+  }
+ ],
+ "Darling Harbour": [
+  {
+   "id": "c65753580",
+   "kind": "near",
+   "cap": "King Street Wharf and the Barangaroo towers across the water; no Bridge in sight"
+  },
+  {
+   "id": "c85066612",
+   "kind": "spot",
+   "cap": "Darling Harbour at night with the Ferris wheel and coloured reflections; Bridge not in this photo"
+  }
+ ],
+ "Mary Booth Reserve": [
+  {
+   "id": "c112863003",
+   "kind": "near",
+   "cap": "Full Bridge arch, city and Opera House across the water at dusk"
+  },
+  {
+   "id": "c86153776",
+   "kind": "near",
+   "cap": "Whole Bridge arch close up on a cloudy day, with a stone ledge in front"
+  },
+  {
+   "id": "c8885132",
+   "kind": "near",
+   "cap": "Red and white New Year fireworks above the full Bridge arch"
+  }
+ ],
+ "Bangalla Road": [
+  {
+   "id": "c72754710",
+   "kind": "near",
+   "cap": "Small Bridge arch on the right, city skyline on the left, over rooftops"
+  }
+ ],
+ "Observatory Hill": [
+  {
+   "id": "c110727782",
+   "kind": "view",
+   "cap": "People on the hill's lawn at sunset, Bridge on the right, harbour and North Sydney"
+  },
+  {
+   "id": "c71646715",
+   "kind": "view",
+   "cap": "Bridge seen end-on over the rooftops, arch and pylons clear"
+  }
+ ],
+ "Bradleys Head": [
+  {
+   "id": "c104872906",
+   "kind": "near",
+   "cap": "City, Opera House and Bridge arch behind the stone column on the rocks"
+  },
+  {
+   "id": "c56124153",
+   "kind": "near",
+   "cap": "Small Bridge arch and skyline across open water, framed by trees"
+  }
+ ],
+ "Foundation & Friends Picnic": [
+  {
+   "id": "c71718424",
+   "kind": "near",
+   "cap": "Opera House in front of the Bridge arch across Farm Cove, with a tree covering part"
+  },
+  {
+   "id": "c52342537",
+   "kind": "near",
+   "cap": "Lawn by the sea wall; only the top of the arch shows above the trees"
+  },
+  {
+   "id": "c57683732",
+   "kind": "spot",
+   "cap": "Open grass slope with people sitting, city towers behind; Bridge not in this photo"
+  }
+ ],
+ "Cremorne Point Reserve": [
+  {
+   "id": "c104872653",
+   "kind": "view",
+   "cap": "City skyline and Opera House across the harbour at dusk; Bridge not in this photo"
+  }
+ ],
+ "Circular Quay West": [
+  {
+   "id": "c50000026",
+   "kind": "view",
+   "cap": "Part of the arch behind flags and palms, with a cruise ship hiding the rest"
+  },
+  {
+   "id": "c50000025",
+   "kind": "spot",
+   "cap": "The wide paved promenade, with the top of the arch at the far end"
+  },
+  {
+   "id": "c56009495",
+   "kind": "spot",
+   "cap": "Small park with lawn, trees and benches, city towers behind; Bridge not in this photo"
+  }
+ ],
+ "Embarkation Park": [
+  {
+   "id": "c55422849",
+   "kind": "near",
+   "cap": "Bridge and Opera House over Woolloomooloo, from much higher up than the park"
+  },
+  {
+   "id": "c58119980",
+   "kind": "spot",
+   "cap": "Narrow strip of lawn with thick shrubs, trees and a green fence"
+  }
+ ],
+ "Loftus Rd at Annandale St": [
+  {
+   "id": "c26650804",
+   "kind": "near",
+   "cap": "Whole Bridge and Opera House over Rushcutters Bay, seen from high up, not street level"
+  }
+ ],
+ "Ballast Point Park": [
+  {
+   "id": "c56266708",
+   "kind": "view",
+   "cap": "Whole arch at left and the city skyline, over the park's lawn and path"
+  },
+  {
+   "id": "c104879756",
+   "kind": "near",
+   "cap": "Zoomed-in sunrise view of just over half the arch and one end's stone pylons"
+  },
+  {
+   "id": "c179981767",
+   "kind": "view",
+   "cap": "City skyline and colourful wharf sheds across the water; Bridge not in this photo"
+  }
+ ],
+ "Clark Island": [
+  {
+   "id": "c191347143",
+   "kind": "spot",
+   "cap": "The tree-covered island seen from the water, with a low grassy end at right"
+  }
+ ],
+ "Clarkes Point Reserve": [
+  {
+   "id": "c24659205",
+   "kind": "near",
+   "cap": "Most of the arch at dawn between two dark headlands, with a ferry and rowers"
+  },
+  {
+   "id": "c24659206",
+   "kind": "near",
+   "cap": "Dawn from the dark shoreline grass: small Bridge arch across the water, tree in front"
+  }
+ ],
+ "Blues Point Reserve": [
+  {
+   "id": "c54822610",
+   "kind": "view",
+   "cap": "Whole Bridge lit at night with the Opera House under it, seen from benches on the lawn"
+  },
+  {
+   "id": "c177351017",
+   "kind": "near",
+   "cap": "Whole Bridge by day with the Opera House under its right side"
+  },
+  {
+   "id": "c144504206",
+   "kind": "near",
+   "cap": "Sunrise under the whole Bridge, Opera House at right, open water in front"
+  }
+ ],
+ "Caffyn Park": [
+  {
+   "id": "c72754710",
+   "kind": "near",
+   "cap": "City skyline and a small Bridge arch at right, over rooftops and trees"
+  }
+ ],
+ "Woolwich Lookout": [
+  {
+   "id": "c3488073",
+   "kind": "near",
+   "cap": "Upper part of the Bridge, small, beyond the water; this may be a different Woolwich lookout"
+  }
+ ],
+ "Sydney Park": [
+  {
+   "id": "c55351822",
+   "kind": "near",
+   "cap": "Path over a grassy hill, hazy city skyline behind brick apartments; Bridge not in this photo"
+  }
+ ],
+ "Cahill Expressway": [
+  {
+   "id": "c52498309",
+   "kind": "view",
+   "cap": "Whole Bridge arch across Circular Quay, above the ferry wharf roofs"
+  },
+  {
+   "id": "c179982616",
+   "kind": "view",
+   "cap": "Bridge behind a docked cruise ship, which hides its left end"
+  },
+  {
+   "id": "k444895549",
+   "kind": "spot",
+   "cap": "Fenced footpath running beside the expressway traffic lanes"
+  }
+ ],
+ "Rozelle Parklands": [
+  {
+   "id": "c143338022",
+   "kind": "spot",
+   "cap": "Big open lawn with three motorway vent stacks; Bridge not in this photo"
+  },
+  {
+   "id": "c143338036",
+   "kind": "spot",
+   "cap": "Wide concrete path with young trees leading toward the three vent stacks"
+  }
+ ],
+ "Shark Island": [
+  {
+   "id": "c38109408",
+   "kind": "near",
+   "cap": "City skyline and the whole arch, small, across open water"
+  },
+  {
+   "id": "c38109420",
+   "kind": "view",
+   "cap": "Island jetty and small beach, with the city and a tiny Bridge across open water"
+  },
+  {
+   "id": "c68848398",
+   "kind": "spot",
+   "cap": "Island shore with sandstone rocks, palms and a grassy slope"
+  }
+ ],
+ "Rushcutters Bay Park": [
+  {
+   "id": "c52987149",
+   "kind": "spot",
+   "cap": "Open lawn by the sea wall, with flats and yacht masts; Bridge not in this photo"
+  },
+  {
+   "id": "c24659143",
+   "kind": "view",
+   "cap": "Yachts on the bay in black and white; only a faint bit of arch behind the masts"
+  },
+  {
+   "id": "c25650821",
+   "kind": "spot",
+   "cap": "Waterside path and stone sea wall looking over the moored yachts"
+  }
+ ],
+ "Opera House Forecourt": [
+  {
+   "id": "c157070885",
+   "kind": "near",
+   "cap": "Forecourt and steps from the garden edge above, with the Bridge left of the sails"
+  },
+  {
+   "id": "c60721178",
+   "kind": "near",
+   "cap": "Ground-level panorama at the city end: Bridge over the water at left, Opera House ahead"
+  },
+  {
+   "id": "c185894415",
+   "kind": "spot",
+   "cap": "The wide paved forecourt and Circular Quay seen from the steps; Bridge not in this photo"
+  }
+ ],
+ "Bayview Hill Road": [
+  {
+   "id": "c12784679",
+   "kind": "near",
+   "cap": "Looking down the street to the harbour; part of the Bridge shows past a tree"
+  },
+  {
+   "id": "c68848221",
+   "kind": "near",
+   "cap": "City skyline and the whole Bridge, small and hazy, over the harbour"
+  }
+ ],
+ "Yurulbin Park": [
+  {
+   "id": "c40349056",
+   "kind": "near",
+   "cap": "Whole Bridge arch across open water, headland and a tower block at its left"
+  },
+  {
+   "id": "c193746418",
+   "kind": "spot",
+   "cap": "Birchgrove ferry wharf shelter with the harbour behind; Bridge not in this photo"
+  }
+ ],
+ "Christison Park": [
+  {
+   "id": "c192097812",
+   "kind": "spot",
+   "cap": "Clifftop lawn looking south along the ocean cliffs; Bridge not in this photo"
+  }
+ ],
+ "Berrys Bay Lookout": [
+  {
+   "id": "c124002643",
+   "kind": "view",
+   "cap": "Bridge arch and the city across Berrys Bay, lookout railing below"
+  },
+  {
+   "id": "c124004902",
+   "kind": "view",
+   "cap": "City skyline over the moored boats; the Bridge arch is out of frame to the left"
+  },
+  {
+   "id": "c99843406",
+   "kind": "near",
+   "cap": "Bridge arch, old ferry and skyline over the treetops at golden hour"
+  }
+ ],
+ "Mrs Macquaries Point": [
+  {
+   "id": "c66225619",
+   "kind": "view",
+   "cap": "Opera House and the Bridge arch side by side across the water on a clear day"
+  },
+  {
+   "id": "c60554659",
+   "kind": "view",
+   "cap": "Opera House and Bridge arch from the grass and rocks at the water's edge"
+  },
+  {
+   "id": "c62617204",
+   "kind": "view",
+   "cap": "Opera House and Bridge arch lit up at dusk"
+  }
+ ],
+ "Circular Quay East": [
+  {
+   "id": "c65751240",
+   "kind": "view",
+   "cap": "Full Bridge arch and its pylons lit up at night across the water"
+  },
+  {
+   "id": "c54618219",
+   "kind": "view",
+   "cap": "Bridge deck and Luna Park past the waterside bar; the top of the arch is cropped"
+  },
+  {
+   "id": "c56084942",
+   "kind": "spot",
+   "cap": "Palm-lined promenade with bar tables, looking to the city; Bridge not in this photo"
+  }
+ ],
+ "Murray Rose Pool": [
+  {
+   "id": "c74477141",
+   "kind": "near",
+   "cap": "Distant Bridge arch beyond moored boats at sunset"
+  }
+ ],
+ "Ridge Street lookout": [
+  {
+   "id": "c112862009",
+   "kind": "view",
+   "cap": "Opera House at left; upper Bridge arch right of the white tower, which hides its left end"
+  },
+  {
+   "id": "c103403921",
+   "kind": "near",
+   "cap": "Same freeway by day, camera pointed further right; the Bridge is just out of frame to the left"
+  }
+ ],
+ "Anzac Bridge walkway": [
+  {
+   "id": "c131308132",
+   "kind": "near",
+   "cap": "Past a railing to the old Glebe Island Bridge; Harbour Bridge not in frame"
+  },
+  {
+   "id": "c75658308",
+   "kind": "spot",
+   "cap": "The road and footpath leading up to the Anzac Bridge towers, with a bus ahead"
+  }
+ ],
+ "Hickson Road Reserve": [
+  {
+   "id": "c149612125",
+   "kind": "view",
+   "cap": "Whole Bridge span and a pylon above the lawn, palms and waterfront path"
+  },
+  {
+   "id": "c170354072",
+   "kind": "view",
+   "cap": "Opera House straight across the water"
+  },
+  {
+   "id": "c197741484",
+   "kind": "spot",
+   "cap": "The lawn and palms, looking back towards Circular Quay and the city"
+  }
+ ],
+ "Elkington Park": [
+  {
+   "id": "c1302890",
+   "kind": "spot",
+   "cap": "Park lawn and brick pavilion ringed by large trees; Bridge not in this photo"
+  },
+  {
+   "id": "c1302892",
+   "kind": "spot",
+   "cap": "Entrance path with the Elkington Park sign and a row of palms"
+  }
+ ],
+ "Fleet Steps": [
+  {
+   "id": "c82284289",
+   "kind": "view",
+   "cap": "Bridge arch rising behind the Opera House across the water at dusk"
+  },
+  {
+   "id": "c127219136",
+   "kind": "nye",
+   "cap": "New Year fireworks by the Opera House, the Bridge mostly lost in glare and smoke"
+  },
+  {
+   "id": "c170751255",
+   "kind": "view",
+   "cap": "Opera House in front of the Bridge arch in daylight, close across the water"
+  }
+ ],
+ "Upper Bradfield Park": [
+  {
+   "id": "c56443488",
+   "kind": "view",
+   "cap": "Most of the arch rising behind trees, seen from the lawn"
+  },
+  {
+   "id": "c57990046",
+   "kind": "spot",
+   "cap": "Sloping lawn beside the Bridge approach, with only a small part of the arch showing"
+  },
+  {
+   "id": "c55991830",
+   "kind": "near",
+   "cap": "Pylons and part of the arch from the lawn edge, with a building hiding the rest"
+  }
+ ],
+ "Mort Bay Park": [
+  {
+   "id": "c47497691",
+   "kind": "near",
+   "cap": "Ferry at the wharf; only a small piece of the arch shows at the far right"
+  }
+ ],
+ "Strickland Estate": [
+  {
+   "id": "c143055111",
+   "kind": "spot",
+   "cap": "Strickland House and its lawn, with the distant city skyline at right; Bridge not in this photo"
+  },
+  {
+   "id": "c104166341",
+   "kind": "spot",
+   "cap": "Boardwalk path down through bushes to a small bay with boats; Bridge not in this photo"
+  }
+ ],
+ "New South Head Rd at Towns Rd": [
+  {
+   "id": "c68848218",
+   "kind": "view",
+   "cap": "Whole Bridge across the harbour, small but clear, with treetops in front"
+  }
+ ],
+ "Luna Park": [
+  {
+   "id": "c64428412",
+   "kind": "near",
+   "cap": "Bridge close overhead, with the Opera House beneath it, from the wharf entrance"
+  },
+  {
+   "id": "c74473700",
+   "kind": "view",
+   "cap": "High view over the park gate: part of the Bridge, with the Opera House under it"
+  },
+  {
+   "id": "c58559422",
+   "kind": "near",
+   "cap": "Spinning Ferris wheel at dusk, with one pylon and part of the Bridge arch at right"
+  }
+ ],
+ "Gladesville Bridge path": [
+  {
+   "id": "c56266712",
+   "kind": "view",
+   "cap": "Harbour Bridge small at left and the city skyline at right, on a hazy day"
+  },
+  {
+   "id": "c56652930",
+   "kind": "view",
+   "cap": "Wide river view with moored boats, a tiny Harbour Bridge and the city skyline"
+  },
+  {
+   "id": "k523513178",
+   "kind": "spot",
+   "cap": "Road deck with tall dark fences on both sides, city skyline above the left one"
+  }
+ ],
+ "North Sydney Olympic Pool": [
+  {
+   "id": "c57827508",
+   "kind": "view",
+   "cap": "Huge Bridge arch overhead, with the Opera House and city across the water"
+  },
+  {
+   "id": "c83318587",
+   "kind": "view",
+   "cap": "The Bridge lit up at night, with the Opera House small underneath"
+  },
+  {
+   "id": "c54426414",
+   "kind": "spot",
+   "cap": "Pool entrance right beside the Bridge pylon, with the arch rising behind"
+  }
+ ],
+ "Illoura Reserve": [
+  {
+   "id": "c54385622",
+   "kind": "near",
+   "cap": "Wide panorama: whole Bridge across open water, with the city skyline to the right"
+  },
+  {
+   "id": "c192807535",
+   "kind": "near",
+   "cap": "Barangaroo towers lit up across the water at night; Bridge not in this photo"
+  }
+ ],
+ "Victoria Rd by Hannan Reserve": [
+  {
+   "id": "k395452018",
+   "kind": "spot",
+   "cap": "Traffic on the road, with shops and the old power station ahead; Bridge not in this photo"
+  }
+ ],
+ "Rose Bay Foreshore": [
+  {
+   "id": "c72754712",
+   "kind": "near",
+   "cap": "Top of the arch, small above the far shore, behind a digger on the sand"
+  },
+  {
+   "id": "c72754711",
+   "kind": "spot",
+   "cap": "Sandy beach and moored boats on a sunny day; Bridge not in this photo"
+  }
+ ]
+}
