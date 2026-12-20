@@ -37,6 +37,10 @@ Then open http://localhost:8123. Three.js loads from a CDN, so you need to be on
 
 Don't edit `site/index.html` by hand: `page.py` writes it. It needs Python 3.12 and Pillow (`pip install pillow`).
 
+### Visit counts
+
+`site/analytics.js` counts visits with [GoatCounter](https://www.goatcounter.com), without cookies or anything personal, plus three actions: playing the show, "Look from here" and "Directions" (not which spot). It only runs on `ar13x3.github.io`, so local copies and forks send nothing. To count visits to your own copy, change `SITE` and `HOST` at the top of that file.
+
 ### Tests
 
 The tests drive a real Chrome window and need Node 22 or later. If Chrome isn't in the usual place, set `CHROME` to its path. Start the test server first with `node scripts/serve.mjs`, then:
