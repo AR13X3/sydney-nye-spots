@@ -11,7 +11,6 @@ else: POS=json.load(open('data/places.json',encoding='utf8'))
 PH=json.load(open('data/photos.json',encoding='utf8'))
 d=json.load(open('data/scored.json',encoding='utf8'))
 HOW={
-"Victoria Rd footpath, White Bay stop": "This is a footpath at a working bus stop on a busy main road, with no seats or toilets. Use the harbour side, cross only at the lights, keep the bus stop clear and never stand on the road. The Anzac Bridge is closed to traffic towards the city from 11pm to 1:30am, so plan the trip home.",
 "Berrys Bay Lookout": "The lookout is in Carradah Park. Roads into Waverton close at 5pm, Balls Head next door is shut, and police can turn people back. Check with North Sydney Council first and have a second choice.",
 "Ridge Street lookout": "Stand on the platform, not the footbridge.",
 "Yarranabbe Park": "The north end has the best view. Bags are checked and glass is not allowed.",

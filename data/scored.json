@@ -1,24 +1,5 @@
 [
  {
-  "name": "Victoria Rd footpath, White Bay stop",
-  "area": "Rozelle",
-  "lat": -33.8685,
-  "lon": 151.1763,
-  "entry": "yes",
-  "km": 3.7,
-  "crowd": 8,
-  "view": 7.5,
-  "dist": 5.1,
-  "group": "walk",
-  "head": "Public place, not an official site.",
-  "facts": "",
-  "model": 0.7,
-  "adj": true,
-  "crowdNote": "Plain footpath, no crowd reports",
-  "viewNote": "Whole arch and pylons in an Oct 2026 street photo, but trees hide part of it in older ones; no Opera House",
-  "total": 72
- },
- {
   "name": "Berrys Bay Lookout",
   "area": "Waverton",
   "lat": -33.84327,

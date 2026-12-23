@@ -3,11 +3,6 @@
 Photos in `site/photos` are by the people below, under the licences shown. They have been made smaller, and the small square copies in `site/thumbs` are cropped. This file is written by `scripts/page.py`.
 
 
-## Victoria Rd footpath, White Bay stop
-
-- [c55776449.jpg](site/photos/c55776449.jpg): Top of the Bridge arch across White Bay, left of the silos, over an old rail line. 2012. Steven Lawler, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Rozelle_NSW_2039,_Australia_-_panoramio_(13).jpg>)
-- [c55776313.jpg](site/photos/c55776313.jpg): Victoria Rd traffic with the city skyline to the left; Bridge not in this photo. 2012. Steven Lawler, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Rozelle_NSW_2039,_Australia_-_panoramio_(4).jpg>)
-
 ## Berrys Bay Lookout
 
 - [c124002643.jpg](site/photos/c124002643.jpg): Bridge arch and the city across Berrys Bay, lookout railing below. 2021. Andrew Harvey, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Andrew_Harvey_-_20210822_163757.jpg>)

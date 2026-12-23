@@ -59,7 +59,6 @@ S=[
 ("Victoria St, north end","Potts Point",-33.86907,151.22336,"maybe",2,"Beside Embarkation Park, which fills by 8:30pm"),
 ("Beare Park","Elizabeth Bay",-33.86988,151.22991,"maybe",4,"Not an official site this year; no crowd numbers found"),
 ("Rushcutters Bay Park","Rushcutters Bay",-33.8746,151.2325,"yes",4,"Council-managed, closes when full"),
-("Victoria Rd footpath, White Bay stop","Rozelle",-33.8685,151.1763,"yes",8,"Plain footpath, no crowd reports"),
 ("Victoria Rd by Hannan Reserve","Rozelle",-33.86611,151.17425,"yes",8,"Plain footpath, no crowd reports"),
 ("Waterdale Park","Rozelle",-33.86435,151.17991,"maybe",6,"Known mainly to locals; road closures start beside it"),
 ("Rozelle Parklands","Rozelle",-33.87167,151.16985,"yes",6,"Large lawns, not an official site this year"),

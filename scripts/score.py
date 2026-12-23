@@ -10,7 +10,6 @@ FIX={
 "Rushcutters Bay Park":(0.5,"Street photos show flats and trees in the way"),
 "Ballast Point Park":(5.5,"Bridge shows between trees in a 2024 photo"),
 "Ridge Street lookout":(6.5,"Opera House clear; most of the upper arch shows beside a tower, with the roadway hidden; a tree may hide part of it"),
-"Victoria Rd footpath, White Bay stop":(7.5,"Whole arch and pylons in an Oct 2026 street photo, but trees hide part of it in older ones; no Opera House"),
 "Victoria Rd by Hannan Reserve":(1,"Street photo shows shopfronts in the way"),
 "Waterdale Park":(3.5,"Trees, and docked cruise ships will likely cover most of the Bridge"),
 "Yarranabbe Park":(8,"Whole arch across the water from the north end; Garden Island hides the Opera House"),

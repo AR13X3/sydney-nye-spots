@@ -14,7 +14,7 @@ const V=()=>J('M.info().view'),ok=(n,v,x='')=>console.log(v?'ok  ':'FAIL',n,x),f
 const mouse=(type,x,y,o={})=>S('Input.dispatchMouseEvent',{type,x,y,...o}),wheel=async(x,y,dx,dy,n=8,mod=0)=>{for(let i=0;i<n;i++){await mouse('mouseWheel',x,y,{deltaX:dx,deltaY:dy,modifiers:mod});await z(16)}await z(700)};
 const drag=async(x,y,dx,dy,o={button:'left',buttons:1},stop=true)=>{await mouse('mouseMoved',x,y);await mouse('mousePressed',x,y,{...o,clickCount:1});for(let i=1;i<=10;i++){await mouse('mouseMoved',x+dx*i/10,y+dy*i/10,o);await z(16)}if(stop)await z(150);await mouse('mouseReleased',x+dx,y+dy,{...o,clickCount:1});await z(700)};
 const key=async(code,k,ms=0)=>{await S('Input.dispatchKeyEvent',{type:'keyDown',code,key:k,text:k.length==1?k:undefined});await z(ms);await S('Input.dispatchKeyEvent',{type:'keyUp',code,key:k})};
-const box=s=>J(`(()=>{const r=document.querySelector('${s}').getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]})()`),mark=()=>J("(()=>{const e=[...document.querySelectorAll('.pin')].find(e=>e.getAttribute('aria-label')?.startsWith('16.'));const r=e.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height]})()"),reset=async()=>{await J('M.home()');await z(2700)};
+const box=s=>J(`(()=>{const r=document.querySelector('${s}').getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]})()`),mark=()=>J("(()=>{const e=[...document.querySelectorAll('.pin')].find(e=>e.getAttribute('aria-label')?.startsWith('15.'));const r=e.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height]})()"),reset=async()=>{await J('M.home()');await z(2700)};
 let a,b;
 if(kind=='desktop'){
  a=await V();await wheel(1100,300,0,-120,4);b=await V();ok('mouse wheel zooms in towards the cursor',b.r<a.r*.75&&b.x>a.x+300,f(b));
@@ -72,7 +72,7 @@ if(kind=='taps'){
  await J("document.querySelector('#strip [aria-current=true]').click()");await z(700);await J("document.getElementById('shut').click()");await z(700);ok('closing details returns focus to the list',await J("!!document.activeElement.closest('#strip')"),await focus());
 }
 if(kind.startsWith('flat')){
- ok('list is there without 3D',await J("document.querySelectorAll('#strip button').length")==64);await J("document.querySelectorAll('#strip button')[2].click()");await z(500);ok('details open',/Ridge/.test(await name()),await name());await J("document.getElementById('f2').click()");ok('every spot',await J("document.querySelectorAll('#strip button').length")==88);
+ ok('list is there without 3D',await J("document.querySelectorAll('#strip button').length")==63);await J("document.querySelectorAll('#strip button')[1].click()");await z(500);ok('details open',/Ridge/.test(await name()),await name());await J("document.getElementById('f2').click()");ok('every spot',await J("document.querySelectorAll('#strip button').length")==87);
  ok('countdown runs',/days|:/.test(await J("document.getElementById('t').textContent")));const im=await S('Page.captureScreenshot',{format:'png'});shot(''+kind+'.png',Buffer.from(im.result.data,'base64'));
 }
 if(kind=='slow'){await z(26000);a=await J('M.info()');ok('picture stays sharp at 30 frames a second',a.scale==1,f([a.scale,a.ms]))}
