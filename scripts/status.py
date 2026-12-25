@@ -11,10 +11,10 @@ OFFICIAL={
 "Mort Bay Park":("free","byo",1,0),"Murray Rose Pool":("free","no",1,0),"North Head":("free","no",1,0),"North Sydney Olympic Pool":("sold","no",1,0),
 "Observatory Hill":("free","no",1,0),"Pirrama Park":("free","byo",1,"full, waitlist only"),"Rose Bay Foreshore":("free","no",1,0),"Bennelong Lawn":("free","sale",1,"by ballot only"),
 "Fleet Steps":("free","sale",1,"by ballot only"),"Foundation & Friends Picnic":("sold","byo",1,"by ballot only"),"Mrs Macquaries Point":("free","sale",1,"by ballot only"),"Tarpeian Lawn":("free","sale",1,"by ballot only"),
-"Shark Island":("sold","byo",1,0),"Simmons Point":("free","byo",0,0),"Strickland Estate":("late","sale",1,0),"Opera House Forecourt":("soon","sale",1,"fully booked"),
+"Shark Island":("sold","byo",1,0),"Simmons Point":("free","byo",0,0),"Strickland Estate":("late","sale",1,0),"Opera House Forecourt":("soon","sale",1,"registration closed"),
 "Taronga Zoo":("sold","sale",1,0),"Thornton Park":("free","byo",0,0),"Upper Bradfield Park":("free","no",1,"at Milsons Point Wharf, fully booked"),"Yarranabbe Park":("free","no",1,0),"Yurulbin Park":("free","byo",1,0)}
 CLOSED={"Balls Head / Coal Loader":"closed","Bayview Hill Road":"road"}
-SAY={"sold":"Ticketed and sold out.","paid":"Paid tickets. Check the venue for what's left.","ballot":"Ballot closed, no tickets left.","soon":"Free tickets, released 10am on 26 December.","late5":"Booked out, but open to anyone after 5pm if not full.","late":"Booked out, but open to anyone after 6pm if not full.","closed":"Closed on New Year's Eve.","road":"Road and foreshore walk closed from 3pm."}
+SAY={"sold":"Ticketed and sold out.","paid":"Paid tickets. Check the venue for what's left.","ballot":"Ballot closed, no tickets left.","soon":"Free, but you need a ticket. Bookings open 10am on 26 December and are expected to run out. None at the door.","late5":"Booked out, but open to anyone after 5pm if not full.","late":"Booked out, but open to anyone after 6pm if not full.","closed":"Closed on New Year's Eve.","road":"Road and foreshore walk closed from 3pm."}
 AL={"no":"no alcohol","byo":"you can bring your own alcohol","sale":"alcohol sold there, but you can't bring your own"}
 COUNCIL={"Clarkes Point Reserve","Woolwich Lookout"}  # promoted by Hunters Hill Council
 MORE={"Waverton Park":"no alcohol, toilets","St Peters Park":"no alcohol, toilets","Kurraba Point / Hodgson Lookout":"no alcohol, portable toilets at Kurraba Reserve","Manns Point":"no alcohol","Christison Park":"no alcohol","Rushcutters Bay Park":"no alcohol"}

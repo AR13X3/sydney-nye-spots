@@ -17,7 +17,7 @@ HOW={
 "Loftus Rd at Annandale St": "The road is closed to cars from 3pm to 2am. Keep to the footpath and keep noise down; people live here.",
 "O'Neill Street": "Keep to the footpath, clear of driveways; people live here.",
 "Christina St": "Keep to the footpath, clear of driveways; people live here.",
-"Opera House Forecourt": "Entry is from 12pm to 3pm only.",
+"Opera House Forecourt": "Entry with a Forecourt ticket is from 12pm to 3pm only.",
 "Thornton Park": "The nearest toilets are at Lookes Avenue Reserve.",
 "North Head": "It is about a 2 km walk from the gate, and no vehicles are allowed in on the night.",
 "Ballast Point Park": "Officially open sunrise to sunset only, with little lighting and no open toilets after dark. The ground is steep, with walls and cliffs, so bring a torch and stay on the paths. Ask Placemaking NSW whether it is open on the night.",

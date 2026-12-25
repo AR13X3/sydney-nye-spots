@@ -30,7 +30,7 @@ jobs:
           page = open('site/index.html', encoding='utf8').read()
           need = {p['f'] for v in json.load(open('data/photos.json', encoding='utf8')).values() for p in v}
           files = ['site/photos/' + f for f in need] + ['site/' + s for s in re.findall(r'<script src="([^":]+)"', page)]
-          files += ['site/city.json'] + ['site/tex/' + t + '.webp' for t in ('green', 'sees', 'shade', 'shore', 'streets')]
+          files += ['site/city.json', 'site/preview.jpg'] + ['site/' + s for s in re.findall(r'<link rel="(?:icon|apple-touch-icon)" href="([^"]+)"', page)] + ['site/tex/' + t + '.webp' for t in ('green', 'sees', 'shade', 'shore', 'streets')]
           missing = [f for f in files if not os.path.exists(f)]
           print(len(files), 'files checked'); assert not missing, missing
           PY

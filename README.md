@@ -1,6 +1,6 @@
 # Sydney NYE spots in 3D
 
-An interactive 3D model of Sydney Harbour at night, showing 87 places to watch the New Year's Eve 2026 fireworks. Each spot is a beam of light. For places you can just turn up to, the brighter and taller the beam, the better the score. Ticketed spots are blue, and sold-out, closed or no-view spots are short and grey.
+An interactive 3D model of Sydney Harbour at night, showing 87 places to watch the New Year's Eve 2026 fireworks. Each spot is a beam of light. For places you can just turn up to, the brighter and taller the beam, the better the score. Ticketed spots are blue, and sold-out, closed or no-view spots are short and grey. Spots that may be shut on the night are dimmer, and come last in the "No ticket" list.
 
 **[Open the map](https://ar13x3.github.io/sydney-nye-spots/)**
 
@@ -80,7 +80,7 @@ Photos are chosen by hand in `data/photo_picks.json`. `photo_search.py commons` 
 
 ## Credits and licences
 
-- **Photos** belong to their photographers, under the Creative Commons and public domain terms listed in [PHOTOS.md](PHOTOS.md). The first screenshot includes cropped photos by Andrew Harvey and Sidneiensis (both [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)).
+- **Photos** belong to their photographers, under the Creative Commons and public domain terms listed in [PHOTOS.md](PHOTOS.md). The first screenshot includes cropped photos by Sidneiensis ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)) and Romain Pontida ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)).
 - **Buildings, water, streets, land use and paths** (`site/city.json`, `site/tex/`): [Overture Maps Foundation](https://overturemaps.org/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and Microsoft, under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 - **Ground heights**: © Commonwealth of Australia (Geoscience Australia), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Landmark positions** were partly measured from NSW Government aerial imagery, © Department of Customer Service.

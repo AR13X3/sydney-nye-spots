@@ -306,11 +306,11 @@ window.initModel = async function (box, pinsEl, { onPick, onProgress, onPad, onV
     pins.forEach((p, i) => { const r = p.r, t = p.t, c = r.g == 'walk' ? heatColour(t).map(v => Math.pow(v / 255, 1.7)) : TINT[r.g], on = r === cur ? 1 : 0, dim = (r.g == 'walk' ? .5 + .95 * t * t : .8) * (on ? 1.05 : 1); BP.array.set([r.x, Math.max(at(r.x, r.y), 1), -r.y, p.len], i * 4); BK.array.set([c[0] * dim, c[1] * dim, c[2] * dim, on], i * 4); });
     bi.instanceCount = pins.length; BP.needsUpdate = BK.needsUpdate = true;
   }
-  const setPins = list => { // list of { r: spot, i: rank, s: score }
+  const setPins = list => { // list of { r: spot, i: rank, s: score, t: colour 0-1, u: may be shut }
     const keep = new Map(pins.map(p => [p.r, p]));
-    pins = list.map(({ r, i, s, t = 1 }) => {
+    pins = list.map(({ r, i, s, t = 1, u }) => {
       let p = keep.get(r); keep.delete(r); if (!p) { const e = document.createElement('button'); e.type = 'button'; e.tabIndex = -1; e.onclick = () => onPick(r); pinsEl.append(e); p = { e, r, len: 0 }; }
-      const off = r.g == 'shut' || r.g == 'none'; p.i = i; p.t = t; p.to = beamLen(off ? s * .45 : s); if (calm || !p.len) p.len = p.to; p.on = p.dot = null; p.e.className = 'pin' + (off ? ' off' : r.g == 'ticket' ? ' tix' : ''); p.e.textContent = i; p.e.setAttribute('aria-label', i + '. ' + r.n + ', score ' + s + ' out of 100. ' + r.e); p.e.style.zIndex = 200 - i; const c = r.g == 'walk' ? heatColour(t) : null; p.e.style.setProperty('--c', c ? `rgb(${c.map(Math.round)})` : ''); p.e.style.setProperty('--on', c && t < .5 ? '#fff4ea' : ''); return p;
+      const off = r.g == 'shut' || r.g == 'none'; p.i = i; p.t = t; p.to = beamLen(off ? s * .45 : u ? s * .6 : s); if (calm || !p.len) p.len = p.to; p.on = p.dot = null; p.e.className = 'pin' + (off ? ' off' : r.g == 'ticket' ? ' tix' : ''); p.e.textContent = i; p.e.setAttribute('aria-label', i + '. ' + r.n + ', score ' + s + ' out of 100. ' + r.e); p.e.style.zIndex = 200 - i; const c = r.g == 'walk' ? heatColour(t) : null; p.e.style.setProperty('--c', c ? `rgb(${c.map(Math.round)})` : ''); p.e.style.setProperty('--on', c && t < .5 ? '#fff4ea' : ''); return p;
     });
     keep.forEach(p => p.e.remove()); paint();
   };
